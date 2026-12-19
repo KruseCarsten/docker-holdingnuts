@@ -1,5 +1,5 @@
 # Stage 1: Build holdingnuts-server from source
-FROM debian:bookworm-slim AS builder
+FROM debian:trixie-slim AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
@@ -22,7 +22,7 @@ RUN mkdir build && cd build && \
     install -Dm755 src/server/holdingnuts-server /usr/games/holdingnuts-server
 
 # Stage 2: Minimal runtime image
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 ARG VERSION="0.0.0.0"
 ARG CREATED="RFC 3339 date-time"
@@ -41,7 +41,7 @@ LABEL org.opencontainers.image.url="https://hub.docker.com/r/bksolutions/holding
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     zlib1g \
-    libsqlite3 \
+    libsqlite3-0 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=builder /usr/games/holdingnuts-server /usr/games/holdingnuts-server
