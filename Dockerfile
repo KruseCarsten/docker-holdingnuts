@@ -14,10 +14,17 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /src
 RUN git clone --depth 1 https://github.com/holdingnuts/holdingnuts.git .
 
+RUN sed -i '/client/Id' CMakeLists.txt
+
 RUN mkdir build && cd build && \
     cmake .. -DCMAKE_INSTALL_PREFIX=/usr && \
-    make -j"$(nproc)" holdingnuts-server && \
+    make -j"$(nproc)" && \
     install -Dm755 src/server/holdingnuts-server /usr/games/holdingnuts-server
+
+#RUN mkdir build && cd build && \
+#    cmake .. -DCMAKE_INSTALL_PREFIX=/usr && \
+#    make -j"$(nproc)" holdingnuts-server && \
+#    install -Dm755 src/server/holdingnuts-server /usr/games/holdingnuts-server
 
 # Stage 2: Minimal runtime image
 FROM debian:bookworm-slim
