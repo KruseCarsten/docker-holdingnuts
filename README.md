@@ -1,10 +1,10 @@
 [![Docker Image Size](https://badgen.net/docker/size/bksolutions/holdingnuts?icon=docker&label=image%20size)](https://hub.docker.com/r/bksolutions/holdingnuts/)
 [![Docker Pulls](https://badgen.net/docker/pulls/bksolutions/holdingnuts?icon=docker&label=pulls)](https://hub.docker.com/r/bksolutions/holdingnuts/)
 [![Docker Stars](https://badgen.net/docker/stars/bksolutions/holdingnuts?icon=docker&label=stars)](https://hub.docker.com/r/bksolutions/holdingnuts/)
-![Github stars](https://badgen.net/github/stars/kca-docker/holdingnuts_server?icon=github&label=stars)
-![Github forks](https://badgen.net/github/forks/KruseCarsten/holdingnuts_server?icon=github&label=forks)
-![Github issues](https://img.shields.io/github/issues/KruseCarsten/holdingnuts_server)
-![Github last-commit](https://img.shields.io/github/last-commit/KruseCarsten/holdingnuts_server)
+![Github stars](https://badgen.net/github/stars/KruseCarsten/docker-holdingnuts?icon=github&label=stars)
+![Github forks](https://badgen.net/github/forks/KruseCarsten/docker-holdingnuts?icon=github&label=forks)
+![Github issues](https://img.shields.io/github/issues/KruseCarsten/docker-holdingnuts)
+![Github last-commit](https://img.shields.io/github/last-commit/KruseCarsten/docker-holdingnuts)
 
 # Holdingnuts Server <!-- omit in toc -->
 
@@ -135,7 +135,7 @@ services:
 
 # Find Us
 
-* [GitHub](https://github.com/kca-docker/holdingnuts_server)
+* [GitHub](https://github.com/KruseCarsten/docker-holdingnuts)
 
 # Contributing
 
@@ -144,14 +144,11 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduc
 # Versioning
 
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the 
-[tags on this repository](https://github.com/kca-docker/holdingnuts_server/tags). 
+[tags on this repository](https://github.com/KruseCarsten/docker-holdingnuts/tags). 
 
 # Authors
 
-* **Briezh Khenloo** - *Project* - [B.Khenloo](https://github.com/KruseCarsten)
-
-See also the list of [contributors](https://github.com/kca-docker/holdingnuts_server/contributors) who 
-participated in this project.
+* **Carsten Kruse** - *Initial Image*
 
 # License
 
