@@ -2,9 +2,9 @@
 [![Docker Pulls](https://badgen.net/docker/pulls/bksolutions/holdingnuts?icon=docker&label=pulls)](https://hub.docker.com/r/bksolutions/holdingnuts/)
 [![Docker Stars](https://badgen.net/docker/stars/bksolutions/holdingnuts?icon=docker&label=stars)](https://hub.docker.com/r/bksolutions/holdingnuts/)
 ![Github stars](https://badgen.net/github/stars/kca-docker/holdingnuts_server?icon=github&label=stars)
-![Github forks](https://badgen.net/github/forks/kca-docker/holdingnuts_server?icon=github&label=forks)
-![Github issues](https://img.shields.io/github/issues/kca-docker/holdingnuts_server)
-![Github last-commit](https://img.shields.io/github/last-commit/kca-docker/holdingnuts_server)
+![Github forks](https://badgen.net/github/forks/KruseCarsten/holdingnuts_server?icon=github&label=forks)
+![Github issues](https://img.shields.io/github/issues/KruseCarsten/holdingnuts_server)
+![Github last-commit](https://img.shields.io/github/last-commit/KruseCarsten/holdingnuts_server)
 
 # Holdingnuts Server <!-- omit in toc -->
 
