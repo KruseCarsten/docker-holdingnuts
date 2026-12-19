@@ -1,8 +1,6 @@
 # Stage 1: Build holdingnuts-server from source
 FROM debian:bookworm-slim AS builder
 
-ARG REPO_PATH=holdingnuts/holdingnuts.git
-
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     ca-certificates \
@@ -12,7 +10,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /src
-RUN git clone --depth 1 https://github.com/{REPO_PATH} .
+RUN git clone --depth 1 https://github.com/holdingnuts/holdingnuts.git .
 
 RUN mkdir build && cd build && \
     cmake .. -DBUILD_CLIENT=OFF -DBUILD_SERVER=ON -DCMAKE_INSTALL_PREFIX=/usr && \
