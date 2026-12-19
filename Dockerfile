@@ -6,6 +6,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates \
     cmake \
     git \
+    libsdl1.2-dev \
+    libsqlite3-dev \
     zlib1g-dev \
     && rm -rf /var/lib/apt/lists/*
 
@@ -13,9 +15,9 @@ WORKDIR /src
 RUN git clone --depth 1 https://github.com/holdingnuts/holdingnuts.git .
 
 RUN mkdir build && cd build && \
-    cmake .. -DBUILD_CLIENT=OFF -DBUILD_SERVER=ON -DCMAKE_INSTALL_PREFIX=/usr && \
-    make -j"$(nproc)" && \
-    make install
+    cmake .. -DCMAKE_INSTALL_PREFIX=/usr && \
+    make -j"$(nproc)" holdingnuts-server && \
+    install -Dm755 src/server/holdingnuts-server /usr/games/holdingnuts-server
 
 # Stage 2: Minimal runtime image
 FROM debian:bookworm-slim
